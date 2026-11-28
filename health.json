@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28T13:49:15+00:00",
+ "built_at": "2026-11-28T21:29:05+00:00",
  "feeds_ok": 25,
  "feeds_total": 28,
  "prices_live": 57,
@@ -9,7 +9,7 @@
  "cftc_ok": 7,
  "cftc_total": 7,
  "calendar_events": 11,
- "stories": 327,
+ "stories": 328,
  "failed_feeds": [
   "Splash247 (shipping)",
   "Guardian Business",
