@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-28T21:29:05+00:00",
- "feeds_ok": 25,
+ "built_at": "2026-11-29T03:25:58+00:00",
+ "feeds_ok": 26,
  "feeds_total": 28,
  "prices_live": 57,
  "prices_total": 57,
@@ -9,12 +9,11 @@
  "cftc_ok": 7,
  "cftc_total": 7,
  "calendar_events": 11,
- "stories": 328,
+ "stories": 326,
  "failed_feeds": [
-  "Splash247 (shipping)",
   "Guardian Business",
   "Guardian World"
  ],
  "feeds_critical_total": 26,
- "feeds_critical_ok": 23
+ "feeds_critical_ok": 24
 }
