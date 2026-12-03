@@ -1,15 +1,15 @@
 {
- "built_at": "2026-12-02T22:18:44+00:00",
+ "built_at": "2026-12-03T21:56:11+00:00",
  "feeds_ok": 26,
  "feeds_total": 28,
  "prices_live": 57,
  "prices_total": 57,
  "fred_ok": 19,
  "fred_total": 19,
- "cftc_ok": 6,
+ "cftc_ok": 7,
  "cftc_total": 7,
- "calendar_events": 11,
- "stories": 410,
+ "calendar_events": 10,
+ "stories": 420,
  "failed_feeds": [
   "Guardian Business",
   "Guardian World"
