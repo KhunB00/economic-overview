@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-04T11:24:18+00:00",
+ "fetched_at": "2026-12-04T20:12:40+00:00",
  "events": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-23",
    "time_note": "20:30 BKK",
-   "label": "US jobs report (non-farm payrolls)"
+   "label": "US core PCE \u2014 the Fed's preferred inflation gauge"
   },
   {
    "date": "2026-12-10",
@@ -17,19 +17,14 @@
    "label": "US GDP"
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-15",
    "time_note": "20:30 BKK",
-   "label": "US core PCE \u2014 the Fed's preferred inflation gauge"
+   "label": "US producer prices (PPI)"
   },
   {
    "date": "2026-12-16",
    "time_note": "20:30 BKK",
    "label": "US retail sales"
-  },
-  {
-   "date": "2026-12-15",
-   "time_note": "20:30 BKK",
-   "label": "US producer prices (PPI)"
   },
   {
    "date": "2026-12-10",
