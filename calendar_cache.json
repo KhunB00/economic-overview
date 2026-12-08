@@ -1,6 +1,11 @@
 {
- "fetched_at": "2026-12-07T14:43:41+00:00",
+ "fetched_at": "2026-12-08T03:56:42+00:00",
  "events": [
+  {
+   "date": "2026-12-16",
+   "time_note": "20:30 BKK",
+   "label": "US retail sales"
+  },
   {
    "date": "2026-12-15",
    "time_note": "20:30 BKK",
@@ -14,17 +19,12 @@
   {
    "date": "2026-12-23",
    "time_note": "20:30 BKK",
-   "label": "US GDP"
+   "label": "US core PCE \u2014 the Fed's preferred inflation gauge"
   },
   {
    "date": "2026-12-23",
    "time_note": "20:30 BKK",
-   "label": "US core PCE \u2014 the Fed's preferred inflation gauge"
-  },
-  {
-   "date": "2026-12-16",
-   "time_note": "20:30 BKK",
-   "label": "US retail sales"
+   "label": "US GDP"
   },
   {
    "date": "2026-12-10",
@@ -43,6 +43,46 @@
   },
   {
    "date": "2026-12-31",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-01-07",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-01-14",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-01-21",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-01-28",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-02-04",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-02-11",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-02-18",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-02-25",
    "time_note": "20:30 BKK",
    "label": "US jobless claims (weekly)"
   }
