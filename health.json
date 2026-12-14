@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-14T01:31:46+00:00",
- "feeds_ok": 24,
+ "built_at": "2026-12-14T16:44:02+00:00",
+ "feeds_ok": 26,
  "feeds_total": 28,
  "prices_live": 57,
  "prices_total": 57,
@@ -9,12 +9,10 @@
  "cftc_ok": 7,
  "cftc_total": 7,
  "calendar_events": 7,
- "stories": 238,
+ "stories": 350,
  "failed_feeds": [
   "Guardian Business",
-  "Guardian World",
-  "Thailand wires",
-  "Wire roundup"
+  "Guardian World"
  ],
  "feeds_critical_total": 26,
  "feeds_critical_ok": 24
