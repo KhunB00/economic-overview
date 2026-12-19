@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-19T13:45:58+00:00",
+ "built_at": "2026-12-19T18:00:42+00:00",
  "feeds_ok": 25,
  "feeds_total": 28,
  "prices_live": 57,
@@ -9,7 +9,7 @@
  "cftc_ok": 7,
  "cftc_total": 7,
  "calendar_events": 4,
- "stories": 382,
+ "stories": 385,
  "failed_feeds": [
   "Guardian Business",
   "US EIA",
