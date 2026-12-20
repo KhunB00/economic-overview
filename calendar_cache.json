@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-20T01:37:30+00:00",
+ "fetched_at": "2026-12-20T07:29:20+00:00",
  "events": [
   {
    "date": "2026-12-23",
    "time_note": "20:30 BKK",
-   "label": "US GDP"
+   "label": "US core PCE \u2014 the Fed's preferred inflation gauge"
   },
   {
    "date": "2026-12-23",
    "time_note": "20:30 BKK",
-   "label": "US core PCE \u2014 the Fed's preferred inflation gauge"
+   "label": "US GDP"
   },
   {
    "date": "2026-12-24",
