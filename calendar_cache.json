@@ -1,9 +1,64 @@
 {
- "fetched_at": "2026-12-29T13:15:25+00:00",
+ "fetched_at": "2026-12-29T21:01:42+00:00",
  "events": [
   {
    "date": "2026-12-31",
    "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-01-07",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-01-14",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-01-21",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-01-28",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-02-04",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-02-11",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-02-18",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-02-25",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-03-04",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-03-11",
+   "time_note": "20:30 BKK",
+   "label": "US jobless claims (weekly)"
+  },
+  {
+   "date": "2027-03-18",
+   "time_note": "19:30 BKK",
    "label": "US jobless claims (weekly)"
   }
  ]

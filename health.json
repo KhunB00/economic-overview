@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-29T13:15:30+00:00",
- "feeds_ok": 25,
+ "built_at": "2026-12-29T21:01:46+00:00",
+ "feeds_ok": 24,
  "feeds_total": 28,
  "prices_live": 57,
  "prices_total": 57,
@@ -8,12 +8,13 @@
  "fred_total": 19,
  "cftc_ok": 7,
  "cftc_total": 7,
- "calendar_events": 1,
- "stories": 311,
+ "calendar_events": 12,
+ "stories": 280,
  "failed_feeds": [
   "Guardian Business",
   "US EIA",
-  "Guardian World"
+  "Guardian World",
+  "Thailand wires"
  ],
  "feeds_critical_total": 26,
  "feeds_critical_ok": 23
