@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-31T03:20:21+00:00",
- "feeds_ok": 25,
+ "built_at": "2026-12-31T11:51:02+00:00",
+ "feeds_ok": 24,
  "feeds_total": 28,
  "prices_live": 57,
  "prices_total": 57,
@@ -9,12 +9,13 @@
  "cftc_ok": 7,
  "cftc_total": 7,
  "calendar_events": 12,
- "stories": 347,
+ "stories": 337,
  "failed_feeds": [
   "Guardian Business",
   "US EIA",
-  "Guardian World"
+  "Guardian World",
+  "Bank of England"
  ],
  "feeds_critical_total": 26,
- "feeds_critical_ok": 23
+ "feeds_critical_ok": 22
 }
